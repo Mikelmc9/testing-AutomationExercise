@@ -10,7 +10,7 @@ Proyecto de pruebas funcionales para [Automation Exercise](https://automationexe
 | `docs-API/` | Colección Postman y entorno de variables. |
 | `database-testing-sql/` | Esquema y datos de prueba, consultas de validación y base SQLite. |
 | `src/test/java/` | Pruebas TestNG y objetos de página Selenium. |
-| `testng.xml` | Descriptor de suite TestNG; sus nombres de clase no coinciden con el paquete de las clases fuente (`tests`). |
+| `testng.xml` | Descriptor de suite TestNG. |
 
 ## Casos de prueba
 
