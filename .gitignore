@@ -1,0 +1,17 @@
+# Archivos compilados de Maven
+target/
+
+# Reportes de ejecución de TestNG
+test-output/
+
+# Configuración local de Eclipse
+.classpath
+.project
+.settings/
+
+# Logs y archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+.vscode/

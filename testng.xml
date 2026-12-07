@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org">
+<suite name="Automation Exercise - Regression Suite">
+    <test name="E2E Functional Tests">
+        <classes>
+            <class name="com.portafolio.tests.LoginTest"/>
+            <class name="com.portafolio.tests.ProductsTest"/>
+            <class name="com.portafolio.tests.ContactUsTest"/>
+            <class name="com.portafolio.tests.RegisterTest"/>
+        </classes>
+    </test>
+</suite>
